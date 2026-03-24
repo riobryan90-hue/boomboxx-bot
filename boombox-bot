@@ -1,0 +1,40 @@
+boombox-bot/
+├── bot.js
+├── package.json
+└── README.md
+{
+  "name": "boombox-bot",
+  "version": "1.0.0",
+  "description": "YouTube to Boombox Converter Bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "discord.js": "^14.14.1",
+    "form-data": "^4.0.0",
+    "ytdl-core": "^4.11.5"
+  }
+}# 🎧 Boombox Bot (GTA SA RP)
+
+Bot Discord untuk convert YouTube ke link MP3 siap Boombox.
+
+## 🚀 Cara Deploy
+
+### 1. Install
+npm install
+
+### 2. Set Environment Variables
+- TOKEN = token bot Discord Kiro
+#4389
+- CLIENT_ID = application ID 1456610608333062307
+
+### 3. Run
+npm start
+
+## 🎮 Command
+/boom url: (link youtube)
+
+## ✅ Output
+Link .mp3 siap pakai di Boombox GTA SA RP
